@@ -1,0 +1,4 @@
+Grid shape: (50, 50)
+Best square: 10x10 from (22,0)
+Sum: 1763
+Runtime: 0.0191s

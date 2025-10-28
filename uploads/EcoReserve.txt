@@ -1,0 +1,4 @@
+Grid shape: (10, 12)
+Best square: 4x4 from (3,6)
+Sum: 1118
+Runtime: 0.0004s
